@@ -12,6 +12,8 @@ If you're interested in using the NanoJ-eSRRF plugin in Fiji, then the best way 
 
 ### Main settings - Main reconstruction parameters
 
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/eSRRF_main_gui.png" alt="drawing" width="500"/>
+
 The main eSRRF plugin will allow you to perform image reconstruction by setting the main parameters, such as the **Radius**, the **Sensitivity**, the **Magnification** and the type(s) of temporal analyses performed.
 
 There are 3 types of temporal analyses:
@@ -28,6 +30,9 @@ The **vibration correction** can be enabled to correct for any drift over time. 
 eSRRF allows to use long time sequence from live cell data efficiently by performing rolling analysis. The **frame gap** determines the number of frames (in the raw data) which will separate two consecutive eSRRF frames. For instance, a 100 frame eSRRF reconstruction with a frame gap of 50 will use frames 1-100 for the first eSRRF frame, then frames 51-150 for the second eSRRF frame, etc.
 
 ### Advanced parameters - GPU/CPU processing
+
+
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/eSRRF_advanced_GUI.png" alt="drawing" width="920"/>
 
 These parameters allow the setting of how the GPU is exploited during the reconstruction. Allowing more resources (large amount of **memory on GPU device** and large **analysis block size**) will speed up the reconstructions but will require a more powerful GPU and/or slow down other ongoing processes on the machine. 
 
