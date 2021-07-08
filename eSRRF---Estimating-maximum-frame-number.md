@@ -12,3 +12,5 @@ The calculation of the SSIM requires the use of regularisation factors, which ca
 <img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/SSIM_trace.png" alt="drawing" width="800"/>
 
 If you expect the dynamics that you recorded to change over time, you can tick the **Calculate cut-off over time**, and it'll be estimated over time on top of the general cut-off estimation. This cut-off over time estimation is less accurate however.
+
+We recommend to **crop the data to a specific area of interest** to improve accuracy and speed of the analysis.
