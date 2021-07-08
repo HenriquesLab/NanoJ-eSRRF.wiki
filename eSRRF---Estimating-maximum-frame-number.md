@@ -9,4 +9,6 @@ The smoothing factor allows the curves to smooth over time and the sigma value d
 
 The calculation of the SSIM requires the use of regularisation factors, which can either be selected from the total bit depth of the image (for instance 0-255 for 8-bit images) or from the dynamic range of the intensity values within the image. 
 
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/SSIM_trace.png" alt="drawing" width="800"/>
+
  
