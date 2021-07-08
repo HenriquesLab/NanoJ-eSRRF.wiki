@@ -1,4 +1,4 @@
-### Advanced parameters - GPU/CPU processing
+# Advanced parameters - GPU/CPU processing
 
 
 <img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/eSRRF_advanced_GUI.png" alt="drawing" width="920"/>
@@ -10,11 +10,11 @@ Please note that the plugin has currently been tested on the following configura
 * Windows 10 machines with Nvidia GTX 1080, 1060
 
 
-### Advanced parameters - Write to disk
+# Advanced parameters - Write to disk
 
 This option will allow the user to save the reconstructions directly to disk, and therefore saving RAM requirements. This is especially useful for reconstructions of large videos.
 
-### Advanced parameters - 3D eSRRF
+# Advanced parameters - 3D eSRRF
 
 3D eSRRF is made possible by the acquisition of multiple planes simultaneously within the sample, such when using **Multi-Focus Microscopy** (MFM), such as the technology developed by Bassam Hajj _et al._, [Whole-cell, multicolor superresolution imaging using volumetric multifocus microscopy](https://www.pnas.org/content/111/49/17480.short).
 
