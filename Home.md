@@ -1,5 +1,18 @@
 # NanoJ-eSRRF
 
+## Features of eSRRF
+
+Some of the new features available in eSRRF are as follows:
+* improved fidelity of reconstructions
+* adaptive reconstruction schemes allowing to explore the compromises between **fidelity** and **resolution**. This is enabled by an integration of our SQUIRREL approach (**[SQUIRREL paper](https://doi.org/10.1038/nmeth.4605)**).
+* estimation of the maximum number of frames to use for eSRRF analysis from a dataset, based on SSIM (or optical flow magnitude) calculation
+* rolling analysis
+* integrated drift correction
+* better memory management
+* full OpenCL integration
+* direct saving to disk for large dataset analysis
+* **eSRRF 3D** recontruction!
+
 ## Installation guide
 
 The latest stable version of eSRRF can be directrly obtained from our Fiji update site: 
