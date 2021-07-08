@@ -11,7 +11,7 @@ Please note that the plugin has currently been tested on the following configura
 
 # Write to disk
 
-This option will allow the user to save the reconstructions directly to disk, and therefore saving RAM requirements. This is especially useful for reconstructions of large videos.
+This option will allow the user to save the reconstructions directly to disk, and therefore saving RAM requirements. This is especially useful for reconstructions of large videos. It currently works for both 2D and 3D analyses.
 
 
 # Advanced reconstruction settings (for testing)
