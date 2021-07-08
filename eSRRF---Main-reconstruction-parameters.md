@@ -18,14 +18,15 @@ The **vibration correction** can be enabled to correct for any drift over time. 
 
 eSRRF allows to use long time sequence from live cell data efficiently by performing rolling analysis. The **frame gap** determines the number of frames (in the raw data) which will separate two consecutive eSRRF frames. For instance, a 100 frame eSRRF reconstruction with a frame gap of 50 will use frames 1-100 for the first eSRRF frame, then frames 51-150 for the second eSRRF frame, etc.
 
-
-# Advanced settings
-
-Pressing this button will open the page to set up the advanced settings for the reconstructions. This includes parameters to control GPU processing, data saving and some testing options, as well as some additional output settings.
-
 # 3D eSRRF
 
 3D eSRRF is made possible by the acquisition of multiple planes simultaneously within the sample, such when using **Multi-Focus Microscopy** (MFM), such as the technology developed by Bassam Hajj _et al._, [Whole-cell, multicolor superresolution imaging using volumetric multifocus microscopy](https://www.pnas.org/content/111/49/17480.short).
 
 The reconstruction of such data will require to provide the spacing between planes as well as a calibration file that can be obtained from beads dataset, in order to spatially registering the planes. This can be calculated by one of the Tools plugin within NanoJ-eSRRF.
+
+
+# Advanced settings
+
+Pressing this button will open the page to set up the advanced settings for the reconstructions. This includes parameters to control GPU processing, data saving and some testing options, as well as some additional output settings.
+
 
