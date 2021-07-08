@@ -24,6 +24,7 @@ eSRRF allows to use long time sequence from live cell data efficiently by perfor
 
 The reconstruction of such data will require to provide the spacing between planes as well as a calibration file that can be obtained from beads dataset, in order to spatially registering the planes. This can be calculated by one of the Tools plugin within NanoJ-eSRRF.
 
+The method is currently **only available for 9 planes (3x3)**.
 
 # Advanced settings
 
