@@ -10,6 +10,18 @@ Upon completion of the sweep, it will return a stack with all the reconstruction
 
 The sweep maps are then displayed as images where the horizontal axis represents the radius range and the vertical axis the sensitivity range (check image calibration for what each pixel represents). The number of frame tested varies between the slices of the sweep map stacks.
 
-The FRC and RSP sweep map output can be used to calculate the F1 metric map, combining the two to find different compromises between fidelity and resolution. You can run the plugin on corresponding sweep maps and see what parameter range is most appropriate for a particular dataset.
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/RSP_map.png" alt="drawing" width="360"/>
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/FRC_map.png" alt="drawing" width="360"/>
+
+
+# Using the F1 metric to estimate the best reconstruction parameters
+
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/GetF1map_GUI.png" alt="drawing" width="720"/>
+
+
+The FRC and RSP sweep map output can be used to calculate the F1 metric map, combining the two to find different compromises between **fidelity** and **FRC resolution**. You can run the plugin on corresponding sweep maps and see what parameter range is most appropriate for a particular dataset. The F1 score is normalised between 0 and 1 and the highest value represents the most balanced compromise between **fidelity** and **FRC resolution**.
+
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/F1_map.png" alt="drawing" width="360"/>
+
 
 
