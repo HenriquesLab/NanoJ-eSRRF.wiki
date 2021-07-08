@@ -22,3 +22,7 @@ These additional options are only for testing purposes and should be kept as def
 * Disabling the intensity weighting allows the observation of the pure raw unweighted radial gradient convergence maps. 
 * The following option determines the type of interpolation that is performed during the radial gradient convergence calculation: the default and most favourable option is via FHT (Fast Hartley Transform), otherwise it will be done using bicubic interpolation as was done in the original SRRF method. The 3D-eSRRF reconstruction currently uses the bicubic interpolation.
 * The macro-pixel patterning sometimes appears and can be estimated and partially removed. This is only the case when using bicubic interpolation and is therefore disabled when using FHT interpolation. 
+
+# Advanced display settings
+
+If the user wishes to display additional intermediate data. It is possible to obtain the gradients and interpolated gradients. The **show image stabilisation plot** option shows a scatter plot of the estimated drift measured in the raw data. The time is colour-coded.
