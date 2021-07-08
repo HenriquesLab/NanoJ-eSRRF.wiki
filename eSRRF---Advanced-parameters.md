@@ -13,8 +13,6 @@ Please note that the plugin has currently been tested on the following configura
 
 This option will allow the user to save the reconstructions directly to disk, and therefore saving RAM requirements. This is especially useful for reconstructions of large videos.
 
-The method is currently only available for 9 planes (3x3).
-
 
 # Advanced reconstruction settings (for testing)
 
@@ -26,3 +24,5 @@ These additional options are only for testing purposes and should be kept as def
 # Advanced display settings
 
 If the user wishes to display additional intermediate data. It is possible to obtain the interpolated gradients. The **show image stabilisation plot** option shows a scatter plot of the estimated drift measured in the raw data. The time is colour-coded.
+
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/VibrationScatterPlot.png" alt="drawing" width="900"/>
