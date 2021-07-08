@@ -25,4 +25,4 @@ These additional options are only for testing purposes and should be kept as def
 
 # Advanced display settings
 
-If the user wishes to display additional intermediate data. It is possible to obtain the gradients and interpolated gradients. The **show image stabilisation plot** option shows a scatter plot of the estimated drift measured in the raw data. The time is colour-coded.
+If the user wishes to display additional intermediate data. It is possible to obtain the interpolated gradients. The **show image stabilisation plot** option shows a scatter plot of the estimated drift measured in the raw data. The time is colour-coded.
