@@ -1,0 +1,15 @@
+# eSRRF parameter sweep
+
+eSRRF provides an explorative reconstruction parameter search by scanning through a range of reconstruction parameters. The parameters that can be scanned are the radius, the sensitivity and the number of frames. The range can be set using the main graphical user interface (GUI), as shown below.
+
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/Parameter_sweep_main_GUI.png" alt="drawing" width="500"/>
+
+Upon completion of the sweep, it will return a stack with all the reconstructions tested. This can be easily inspected. Additionally, the output of the sweep can provide maps that represent how the Resolution-Scaled Pearson (RSP) coefficient and the Fourier Ring Correlation (FRC)- based resolution vary across the parameter range, respectively representing the **image fidelity** and the **image resolution** of the eSRRF output. You can choose which output to visualise in the Advanced GUI:
+
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/Parameter_sweep_advanced_GUI.png" alt="drawing" width="580"/>
+
+The sweep maps are then displayed as images where the horizontal axis represents the radius range and the vertical axis the sensitivity range (check image calibration for what each pixel represents). The number of frame tested varies between the slices of the sweep map stacks.
+
+The FRC and RSP sweep map output can be used to calculate the F1 metric map, combining the two to find different compromises between fidelity and resolution. You can run the plugin on corresponding sweep maps and see what parameter range is most appropriate for a particular dataset.
+
+
