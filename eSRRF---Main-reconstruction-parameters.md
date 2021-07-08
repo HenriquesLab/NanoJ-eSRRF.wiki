@@ -1,7 +1,5 @@
 # Main reconstruction parameters
 
-<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/eSRRF_main_gui.png" alt="drawing" width="500"/>
-
 The main eSRRF plugin will allow you to perform image reconstruction by setting the main parameters, such as the **Radius**, the **Sensitivity**, the **Magnification** and the type(s) of temporal analyses performed.
 
 There are 3 types of temporal analyses:
@@ -12,6 +10,9 @@ There are 3 types of temporal analyses:
 The **wide-field interpolation** reconstruction will return the interpolated average of the raw stack at the same magnification as the eSRRF reconstructions.
 
 The **vibration correction** can be enabled to correct for any drift over time. This is performed via cross-correlation based on the drift correction performed by NanoJ-Core.
+
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/eSRRF_main_gui.png" alt="drawing" width="500"/>
+
 
 # Rolling analysis
 
