@@ -13,5 +13,12 @@ Please note that the plugin has currently been tested on the following configura
 
 This option will allow the user to save the reconstructions directly to disk, and therefore saving RAM requirements. This is especially useful for reconstructions of large videos.
 
-
 The method is currently only available for 9 planes (3x3).
+
+
+# Advanced reconstruction settings (for testing)
+
+These additional options are only for testing purposes and should be kept as default unless a specific component need to be tested. This is mainly aimed at developers. 
+* Disabling the intensity weighting allows the observation of the pure raw unweighted radial gradient convergence maps. 
+* The following option determines the type of interpolation that is performed during the radial gradient convergence calculation: the default and most favourable option is via FHT (Fast Hartley Transform), otherwise it will be done using bicubic interpolation as was done in the original SRRF method. The 3D-eSRRF reconstruction currently uses the bicubic interpolation.
+* The macro-pixel patterning sometimes appears and can be estimated and partially removed. This is only the case when using bicubic interpolation and is therefore disabled when using FHT interpolation. 
