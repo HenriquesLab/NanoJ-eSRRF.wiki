@@ -1,12 +1,10 @@
 # NanoJ-eSRRF
 
 ## Installation guide
-If you're interested in using the NanoJ-eSRRF plugin in Fiji, then the best way to do this is via the Fiji updater:
-* In Fiji, go to _Help > Update..._
-* Click _Manage Update Sites_ in the bottom left window of the ImageJ Updater window that appears after Fiji is done checking for updates
-* In the Manage Update Sites window that appears, tick the boxes next to _NanoJ-Core_ and _NanoJ-eSRRF_ and then press _Close_
-* Press _Apply changes_ in the ImageJ Updater window, and then restart Fiji
-* You should now have the menu options for _NanoJ-eSRRF_ in your Plugins menu ready to go :)
+
+The latest stable version of eSRRF can be directrly obtained from our Fiji update site: **https://sites.imagej.net/NanoJ-LiveSRRF/**
+
+Information about update sites can be found [here](https://imagej.net/update-sites/).
 
 ## How to use eSRRF
 
