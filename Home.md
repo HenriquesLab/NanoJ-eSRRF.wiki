@@ -2,7 +2,9 @@
 
 ## Installation guide
 
-The latest stable version of eSRRF can be directrly obtained from our Fiji update site: **https://sites.imagej.net/NanoJ-LiveSRRF/**
+The latest stable version of eSRRF can be directrly obtained from our Fiji update site: 
+
+**https://sites.imagej.net/NanoJ-LiveSRRF/**
 
 Information about update sites can be found [here](https://imagej.net/update-sites/).
 
