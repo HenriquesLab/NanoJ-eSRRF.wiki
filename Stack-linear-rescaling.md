@@ -1,2 +1,2 @@
-With this function the grey scale of each image in the stack is rescaled individually to enhance the contrast (0.5% of the pixels will be saturated) to visualise the results of a parameter sweep. 
+With this function the grey scale of each image in the stack is rescaled individually to enhance the contrast XXX to visualise the results of a parameter sweep. 
             
