@@ -11,6 +11,8 @@ Typically, this is done with fluorescent beads on a cover slip and a Z-stack acq
 
 # c. Creating the calibration table
 
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/eSRRF_main_gui.png" alt="drawing" width="500"/>
+
 The _Get spatial registration from MFM data_ plugin will analyse that data and export a calibration table, containing information about the X and Y shift of each plane, the rotation angle and their respective axial offset. This is currently only implemented for 3x3 MFM dataset, corresponding to 9 planes.
 
 # d. Reconstructing the 3D eSRRF volumes
