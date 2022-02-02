@@ -1,3 +1,9 @@
 This plugin will take a stack of raw data and will auto-scale each slice/frame individually before creating an RGB copy of that stack. This is for instance a great way to easily visualise the reconstruction output of the **Parameter sweep** plugin. 
 
 For instance, apply an LUT to the data stack and Reset for display. You'll obtain an RGB stack with all reconstructions. These can be displayed as a Montage with the _Image > Stack > Make Montage..._ plugin.
+
+Before: 
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/eSRRF_SweepMontage_notescaled.png" alt="drawing" width="300"/>
+
+After:
+<img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/eSRRF_SweepMontage_rescaled.png" alt="drawing" width="300"/>
