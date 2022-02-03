@@ -1,2 +1,2 @@
-With this function the grey scale of each image in the stack is rescaled individually to enhance the contrast XXX to visualise the results of a parameter sweep. 
+With this function the grey scale of each image in the stack is rescaled by a linear function to match the signal range of the first frame facilitate the comparison of image resolution without signal level bias. 
             
