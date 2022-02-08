@@ -1,2 +1,2 @@
-With this function the grey scale of each image in the stack is rescaled by a linear function to match the signal range of the first frame facilitate the comparison of image resolution without signal level bias. 
+With this function the grey scale of each image in the stack is rescaled by a linear function to match the signal range of the first frame. This allows for example to apply a bleaching correction or to facilitate the comparison of image resolution without signal level bias. 
             
