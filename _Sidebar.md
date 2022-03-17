@@ -14,3 +14,8 @@
 + [Reset stack for display](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Reset-stack-for-display)
 + [Stack linear rescaling](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Stack-linear-rescaling)
 + [Save all open images as tiff](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Save-all-open-images-as-tiff)
++ [Simulate drift on stack](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Simulate-drift-on-stack)
++ [Simulate bead carpet](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Simulate-bead-carpet)
++ [Fluorescence simulator](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Fluorescence-simulator)
++ [Estimate PSF size using integrated Guassian](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Estimate-PSF-size-using-integrated-Gaussian)
++ [Extract 3D PSF from stack](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Extract-3D-PSF-from-stack)
