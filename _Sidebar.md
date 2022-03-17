@@ -13,3 +13,4 @@
 + [Get OpenCL info](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Get-OpenCL-info)
 + [Reset stack for display](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Reset-stack-for-display)
 + [Stack linear rescaling](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Stack-linear-rescaling)
++ [Save all open images as tiff](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Save-all-open-images-as-tiff)
