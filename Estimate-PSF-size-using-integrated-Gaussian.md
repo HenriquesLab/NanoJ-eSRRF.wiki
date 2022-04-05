@@ -5,9 +5,6 @@ Output:
 
 * X0: center position in x 
 * Y0: center position in y 
-
 * Sigma: standard deviation in nm 
-
 * Amplitude: peak intensity maximum 
-
 * Background: background level 
