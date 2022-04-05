@@ -3,12 +3,11 @@ Based on the image of a single emitter or a fluorescent bead with a size below t
 
 Output: 
 
-X0: center position in x 
+* X0: center position in x 
+* Y0: center position in y 
 
-Y0: center position in y 
+* Sigma: standard deviation in nm 
 
-Sigma: standard deviation in nm 
+* Amplitude: peak intensity maximum 
 
-Amplitude: peak intensity maximum 
-
-Background: background level 
+* Background: background level 
