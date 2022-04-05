@@ -3,8 +3,8 @@ Based on the image of a single emitter or a fluorescent bead with a size below t
 
 Output: 
 
-* **X0**: center position in x 
-* Y0: center position in y 
-* Sigma: standard deviation in nm 
-* Amplitude: peak intensity maximum 
-* Background: background level 
+* **X0**: center position in x in pixels
+* **Y0**: center position in y in pixels
+* **Sigma**: standard deviation in nm 
+* **Amplitude**: peak intensity maximum (Gaussian) or total intensity (integrated Gaussian)
+* **Background**: background level 
