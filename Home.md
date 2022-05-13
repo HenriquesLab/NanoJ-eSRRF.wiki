@@ -21,6 +21,9 @@ The latest stable version of eSRRF can be directrly obtained from our Fiji updat
 
 Information about update sites can be found [here](https://imagej.net/update-sites/).
 
+## Test data
+We have published test datasets including eSRRF parameter suggestions on [Zenodo](https://doi.org/10.5281/zenodo.6466472). Download and get started right away!
+
 ## How to use eSRRF
 
 Please use the various links on the side bar to the right to learn to use the different functionalities of eSRRF. You will find information about what the parameters are and how to use them.
