@@ -5,8 +5,8 @@
 These parameters allow the setting of how the GPU is exploited during the reconstruction. Allowing more resources (large amount of **memory on GPU device** and large **analysis block size**) will speed up the reconstructions but will require a more powerful GPU and/or slow down other ongoing processes on the machine. 
 
 Please note that the plugin has currently been tested on the following configurations:
-* MacBook Pro with embedded GPU
-* Windows 10 machines with Nvidia GTX 1080, 1060
+* MacBook Pro with embedded GPU (Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz, AMD Radeon Pro 5500M Compute Engine)
+* Windows 10 machines with Nvidia GTX 1080, 1060 & Nvidia GeForce GTX 1660 Ti
 
 
 # Write to disk
