@@ -11,7 +11,7 @@ Some of the new features available in eSRRF are as follows:
 * better memory management
 * full OpenCL integration
 * direct saving to disk for large dataset analysis
-* **eSRRF 3D** recontruction!
+* **eSRRF 3D** reconstruction!
 
 ## Installation guide
 
