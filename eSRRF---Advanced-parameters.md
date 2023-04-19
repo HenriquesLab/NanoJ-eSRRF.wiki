@@ -7,7 +7,7 @@ These parameters allow the setting of how the GPU is exploited during the recons
 Please note that the plugin has currently been tested on the following configurations:
 * MacBook Pro with embedded GPU (Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz, AMD Radeon Pro 5500M Compute Engine)
 * Windows 10 machines with Nvidia GTX 1080, 1060 & Nvidia GeForce GTX 1660 Ti with a 516.94 driver, DirectX runtime version 12, and Nvidia CUDA 11.7.101 driver.
-* Windows 10 machine with Nvidia GeForce RTX 3080 
+* Windows 10 machine with Nvidia GeForce RTX 3080 GPU with 528.49 driver and Nvidia CUDA 12.0.1 driver
 * Windows 11 machine with Nvidia RTX 4090 GPU with 531.29 driver, DirectX runtime version 12, and Nvidia CUDA 12.1.68 driver
 
 
