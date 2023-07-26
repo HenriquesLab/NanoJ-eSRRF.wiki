@@ -51,20 +51,22 @@ There have been some issues reported when using NanoJ-eSRRF on Windows 10/11 mac
 * Close Fiji
 * Install the OpenCL™ and OpenGL® Compatibility Pack (https://apps.microsoft.com/store/detail/opencl%E2%84%A2-and-opengl%C2%AE-compatibility-pack/9NQPSL29BFFF?hl=en-us&gl=us&activetab=pivot%3Aoverviewtab)
 
-* Go to the folder /.../Fiji.app/jars and remove these .jar files:
+* Either update eSRRF via the update site: https://sites.imagej.net/NanoJ-LiveSRRF
+or manually exchange the libraries as described in the following steps:
+** Go to the folder /.../Fiji.app/jars and remove these .jar files:
   1) jogl-all-2.4.0-rc-20211011.jar
   2) jocl-all-2.4.0-rc-20211011.jar
   3) joal-all-2.4.0-rc-20211011.jar
   4) gluegen-rt-2.4.0-rc-20210111.jar
-* Go to:  [https://jogamp.org/deployment/archive/rc/v2.5.0-rc-20230523/jar/](https://jogamp.org/deployment/archive/rc/v2.5.0-rc-20230523/jar/) and download the following files: jogl-all.jar, jocl.jar, joal.jar, gluegen.jar
-*Place these four files in the folder /.../Fiji.app/jars
-* Go to the folder /.../Fiji.app/jars/win64 and remove these .jar files: 
+** Go to:  [https://jogamp.org/deployment/archive/rc/v2.5.0-rc-20230523/jar/](https://jogamp.org/deployment/archive/rc/v2.5.0-rc-20230523/jar/) and download the following files: jogl-all.jar, jocl.jar, joal.jar, gluegen.jar
+** Place these four files in the folder /.../Fiji.app/jars
+** Go to the folder /.../Fiji.app/jars/win64 and remove these .jar files: 
   1) gluegen-rt-2.4.0-rc-20210111-natives-windows-amd64.jar
   2) joal-2.4.0-rc-20210111-natives-windows-amd64.jar
   3) jocl-2.4.0-rc-20210111-natives-windows-amd64.jar
-* Go to:  [https://jogamp.org/deployment/archive/rc/v2.5.0-rc-20230523/jar/](https://jogamp.org/deployment/archive/rc/v2.5.0-rc-20230523/jar/) and download the following files: gluegen-rt-natives-windows-amd64.jar, jocl-natives-windows-amd64.jar, joal-natives-windows-amd64.jar
-* Place these three files in the folder /.../Fiji.app/jars/win64
-* Restart Fiji
+** Go to:  [https://jogamp.org/deployment/archive/rc/v2.5.0-rc-20230523/jar/](https://jogamp.org/deployment/archive/rc/v2.5.0-rc-20230523/jar/) and download the following files: gluegen-rt-natives-windows-amd64.jar, jocl-natives-windows-amd64.jar, joal-natives-windows-amd64.jar
+** Place these three files in the folder /.../Fiji.app/jars/win64
+** Restart Fiji
 
 Now all NanoJ plugins should work.
 
