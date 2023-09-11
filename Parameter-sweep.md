@@ -18,7 +18,12 @@ The sweep maps are then displayed as images where the horizontal axis represents
 
 <img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/GetF1map_GUI.png" alt="drawing" width="720"/>
 
-The FRC and RSP sweep map output can be used to calculate the QnR metric map, combining the two to find different compromises between **fidelity** and **FRC resolution**. You can run the plugin on corresponding sweep maps and see what parameter range is most appropriate for a particular dataset. The QnR score is normalised between 0 and 1 and the highest value represents the most balanced compromise between **fidelity** and **FRC resolution**.
+The FRC and RSP sweep map output can be used to calculate the **Quality and Resolution (QnR)** metric map, combining the two image quality metrics to find a compromise between image **fidelity** and **FRC resolution**. 
+The intention here is to provide quantitative metrics to guide the user towards an informed decision while keeping the human-in-the-loop. 
+It is very important to consider as a user that while the QnR map can directly highlight optimal reconstruction settings by indicating the maximum QnR parameter, local variations in background level, emitter density, and sample structure across the field of view can cause different reconstruction requirements and non-linearities in the QnR-maps. Therefore, a critical analysis of the reconstruction results of the sweep range by the user is mandatory. Keep in mind that FRC, RPC, and QnR may not guarantee reliability for downstream analysis, but they will help you in selecting parameters that balance resolution and artifacts. 
+We recommend saving the sweep results and reporting the sweep range and the choosen reconstruction parameters. 
+However, by guiding users through quantitative optimization, eSRRF aims to reduce bias relative to manual parameter tuning. 
+You can run the plugin on corresponding sweep maps and see what parameter range is most appropriate for a particular dataset. The QnR score is normalised between 0 and 1 and the highest value represents the most balanced compromise between **fidelity** and **FRC resolution**.
 
 <img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/F1_map.png" alt="drawing" width="360"/>
 
