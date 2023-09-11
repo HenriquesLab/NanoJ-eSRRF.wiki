@@ -14,15 +14,15 @@ The sweep maps are then displayed as images where the horizontal axis represents
 <img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/FRC_map.png" alt="drawing" width="360"/>
 
 
-# Using the F1 metric to estimate the best reconstruction parameters
+# Using the QnR metric to estimate the best reconstruction parameters
 
 <img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/GetF1map_GUI.png" alt="drawing" width="720"/>
 
-The FRC and RSP sweep map output can be used to calculate the F1 metric map, combining the two to find different compromises between **fidelity** and **FRC resolution**. You can run the plugin on corresponding sweep maps and see what parameter range is most appropriate for a particular dataset. The F1 score is normalised between 0 and 1 and the highest value represents the most balanced compromise between **fidelity** and **FRC resolution**.
+The FRC and RSP sweep map output can be used to calculate the QnR metric map, combining the two to find different compromises between **fidelity** and **FRC resolution**. You can run the plugin on corresponding sweep maps and see what parameter range is most appropriate for a particular dataset. The QnR score is normalised between 0 and 1 and the highest value represents the most balanced compromise between **fidelity** and **FRC resolution**.
 
 <img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/F1_map.png" alt="drawing" width="360"/>
 
-For the calculation of the F1 map, the FRC resolution map needs to be normalised. For this, the plugin uses a logistic conversion of the map using the FRC resolution min and max from the user interface. The automatic setting of min and max here will use the global minimum and maximum from the whole stack of FRC maps.
+For the calculation of the QnR map, the FRC resolution map needs to be normalised. For this, the plugin uses a logistic conversion of the map using the FRC resolution min and max from the user interface. The automatic setting of min and max here will use the global minimum and maximum from the whole stack of FRC maps.
 
 If the pixel size was set in the raw dataset used for the reconstructions, then the FRC resolution map is expressed in micrometer. Otherwise, it will be in number of pixels. The rescaled (normalised) FRC map can be displayed as well as a logistic conversion curve used for the conversion.
 
