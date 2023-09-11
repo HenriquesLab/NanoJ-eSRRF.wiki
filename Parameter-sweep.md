@@ -18,7 +18,9 @@ The sweep maps are then displayed as images where the horizontal axis represents
 
 <img src="https://github.com/HenriquesLab/NanoJ-eSRRF/blob/master/wiki_files/GetF1map_GUI.png" alt="drawing" width="720"/>
 
-The FRC and RSP sweep map output can be used to calculate the **Quality and Resolution (QnR)** metric map, combining the two image quality metrics to find a compromise between image **fidelity** and **FRC resolution**. 
+The FRC is a quantitative metric that allows to determine the image resolution of an eSRRF reconstruction. The Resolution-scaled Pearson correlation coefficient (RSP) serves as a metric for structural discrepancies between the reference and super-resolution images, which is also referred to as image fidelity.
+
+The FRC and RSP sweep map output can be used to calculate the **Quality and Resolution (QnR)** metric map, combining the two image quality metrics to find a compromise between image **fidelity** and **resolution**. 
 
 The intention here is to provide quantitative metrics to guide the user towards an informed decision while keeping the human-in-the-loop. 
 It is very important to consider as a user that, while the QnR map can directly highlight optimal reconstruction settings by indicating the maximum QnR parameter, local variations in background level, emitter density, and sample structure across the field of view can cause different reconstruction requirements and non-linearities in the QnR-maps. 
