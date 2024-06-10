@@ -4,7 +4,7 @@ A straight forward way to eSRRF batch processing is ImageJ macro scripting. To r
 
 The arguments of the command specify the magnification, radius and sensitivity parameters, the frame window ("#= "), the vibration correction (activate by "vibration"), the reconstruction modes (acitvate by "avg", "var", "tac2", "wide-field"), the rolling window overlap (activate by "perform" and specify by "#_0= ") and 3DSRRF processing (activate by "3Dsrrf" and specify axial distance in nm "axial= ").
 
-This is an example script to run eSRRF processing on a whole folder:
+This is an example script to run eSRRF processing on all .nd2 files in a folder:
 ``` 
 // Get path to temp directory
 dir = "D:\!!!ADD PATH!!!";
