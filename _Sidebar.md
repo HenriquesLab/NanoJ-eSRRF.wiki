@@ -8,6 +8,7 @@
 **Protocols**
 + [Suggested eSRRF protocol](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Suggested-eSRRF-protocol)
 + [How to do 3D eSRRF](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Doing-3D-eSRRF)
++ [Batch processing](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Batch-processing)
 
 **Tools**
 + [Get OpenCL info](https://github.com/HenriquesLab/NanoJ-eSRRF/wiki/Get-OpenCL-info)
